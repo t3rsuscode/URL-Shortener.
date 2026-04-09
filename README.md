@@ -94,7 +94,7 @@ GET /{code}
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/yourusername/url-shortener.git
+git clone https://github.com/t3rsuscode/url-shortener.git
 cd url-shortener
 
 # 2. Configure environment
